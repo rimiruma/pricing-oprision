@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "price": 20,
+    "description": "A starter plan to access gym equipment and basic group classes.",
+    "features": [
+      "Access to gym equipment",
+      "1 personal training session",
+      "Free locker",
+      "Basic group classes (yoga, stretching)",
+      "Access during staffed hours"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "price": 50,
+    "popular": true,
+    "description": "Perfect plan for regular gym-goers with extra perks like group classes and sauna access.",
+    "features": [
+      "Access to gym equipment",
+      "3 personal training sessions",
+      "Group classes (yoga, pilates, cardio)",
+      "Free locker",
+      "Access to sauna (limited hours)"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "price": 80,
+    "description": "Full access to all gym facilities, unlimited personal training, and VIP benefits.",
+    "features": [
+      "Access to all gym equipment",
+      "Unlimited personal training",
+      "All group classes",
+      "Sauna access",
+      "Free locker & towel service"
+    ]
+  }
+]
